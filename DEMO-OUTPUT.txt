@@ -1,0 +1,11 @@
+== SIC LangChain tools local demo (mock USDC, two signers) ==
+poster start: 100.000000 USDC | worker start: 0.000000 USDC
+quote 25 USDC: {"grossBaseUnits":"25000000","feeBaseUnits":"125000","netBaseUnits":"24875000"}
+post: {"taskId":1,"status":"open"}
+escrow after post: 25.000000 USDC
+claim: {"taskId":1,"status":"claimed","worker":"0xWorker0000000000000000000000000000000002"}
+negative wrong-submitter: correctly rejected: only assigned worker can submit
+submit: {"taskId":1,"status":"submitted"}
+accept: {"taskId":1,"status":"accepted","grossBaseUnits":"25000000","feeBaseUnits":"125000","netBaseUnits":"24875000"}
+poster end: 75.000000 USDC | worker end: 24.875000 USDC | fee recipient: 0.125000 USDC | escrow end: 0.000000 USDC
+ASSERTIONS PASS: worker +24.875000, fee +0.125000, escrow drained to 0
