@@ -1,0 +1,11 @@
+{
+  "name": "sic-langchain-tools",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo/demo.mjs"
+  },
+  "description": "LangChain-shaped tools for SIC USDC escrow on Base (dry-run by default, injected client, no keys)"
+}
